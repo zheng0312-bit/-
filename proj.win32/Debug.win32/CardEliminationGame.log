@@ -1,0 +1,14 @@
+﻿D:\vs\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(2189,5): warning MSB9008: 引用的项目 ..\cocos2d\external\Box2D\proj.win32\libbox2d.vcxproj 不存在。
+  AppDelegate.cpp
+  GameScene.cpp
+C:\Users\zyx\Desktop\Netease\Cocos 纸牌游戏\CardEliminationGame\Classes\GameScene.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Users\zyx\Desktop\Netease\Cocos 纸牌游戏\CardEliminationGame\Classes\AppDelegate.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Users\zyx\Desktop\Netease\Cocos 纸牌游戏\CardEliminationGame\Classes\game\configs\loaders\LevelConfigLoader.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“../Classes/AppDelegate.cpp”)
+  
+C:\Users\zyx\Desktop\Netease\Cocos 纸牌游戏\CardEliminationGame\Classes\game\configs\loaders\LevelConfigLoader.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“../Classes/GameScene.cpp”)
+  
+  CardEliminationGame.vcxproj -> C:\Users\zyx\cocos-build\CardEliminationGame\Debug.win32\CardEliminationGame.exe
+  正在执行自定义生成步骤
+  Resources copy skipped
